@@ -41,8 +41,8 @@ patch:
     label_font_face: 微软雅黑
     label_font_point: 15
     # 标签格式：%s 会被替换成 1、2、3……；竖排时标签显示在每一列的顶端
-    # 嫌「1.」的点号碍眼，可改成 '%s'，或写成 '' 完全不显示标签
-    label_format: '%s.'
+    # 嫌弃候选词序号「❶.」后面的点号碍眼，可改成 '%s'，或写成 '' 完全不显示标签
+    label_format: '%s'
     layout:
       align_type: center
       border_width: 2
